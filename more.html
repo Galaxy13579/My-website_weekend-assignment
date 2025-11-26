@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Harry Potter Beginner's Guide</title>
+  <link rel="stylesheet" href="more.css">
+   </head>
+<body>
+  <h1>Harry Potter Beginner's Guide</h1>
+
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="characters">Characters</button>
+    <button class="tab-btn" data-tab="relationships">Relationships</button>
+    <button class="tab-btn" data-tab="places">Places</button>
+    <button class="tab-btn" data-tab="summaries">Book Summaries</button>
+  </div>
+
+  <div id="characters" class="tab-content active">
+    <h2>Main Characters</h2>
+    <div class="section-item"><strong>Harry Potter</strong> - The Boy Who Lived, brave and compassionate, destined to face Voldemort.</div>
+    <div class="section-item"><strong>Hermione Granger</strong> - Brilliant and resourceful witch, loyal friend, often the voice of reason.</div>
+    <div class="section-item"><strong>Ron Weasley</strong> - Harry's best friend, humorous and loyal, proves his courage in critical moments.</div>
+    <div class="section-item"><strong>Lord Voldemort</strong> - Dark wizard obsessed with immortality and power, Harry's mortal enemy.</div>
+    <div class="section-item"><strong>Albus Dumbledore</strong> - Wise headmaster of Hogwarts, mentor guiding Harry against Voldemort.</div>
+    <div class="section-item"><strong>Severus Snape</strong> - Complex figure, outwardly antagonistic but secretly protective, embodying redemption.</div>
+    <div class="section-item"><strong>Sirius Black</strong> - Harry's godfather, wrongly imprisoned, represents family and loyalty.</div>
+    <div class="section-item"><strong>Rubeus Hagrid</strong> - Keeper of Keys at Hogwarts, kind-hearted giant, introduces Harry to the wizarding world.</div>
+    <div class="section-item"><strong>Minerva McGonagall</strong> - Stern but fair professor, fiercely protective of her students.</div>
+    <div class="section-item"><strong>Ginny Weasley</strong> - Ron's sister, strong and independent, later becomes Harry's love interest.</div>
+  </div>
+
+  <div id="relationships" class="tab-content">
+    <h2>Character Relationships</h2>
+    <p><strong>The Trio (Harry, Ron, Hermione)</strong> - Their friendship is the emotional core of the series, tested but unbreakable.</p>
+    <p><strong>Harry & Dumbledore</strong> - Mentor and student, guiding Harry toward his destiny.</p>
+    <p><strong>Harry & Voldemort</strong> - Mortal enemies, linked by prophecy and shared powers, embodying good vs. evil.</p>
+    <p><strong>Harry & the Weasleys</strong> - The Weasley family provides Harry with love and belonging he never had at Privet Drive.</p>
+    <p><strong>Ron & Hermione</strong> - Their friendship evolves into romance, showing growth and loyalty.</p>
+    <p><strong>Snape's Loyalty</strong> - Complex relationship with Harry, outwardly hostile but secretly protective due to his love for Lily Potter.</p>
+    <p><strong>Sirius & Harry</strong> - Godfather and godson bond, giving Harry a sense of family.</p>
+  </div>
+
+  <div id="places" class="tab-content">
+    <h2>Important Places</h2>
+    <div class="section-item"><strong>Hogwarts</strong> - Magical school, the heart of the series, full of secrets and enchanted classrooms.</div>
+    <div class="section-item"><strong>Diagon Alley</strong> - Bustling wizard marketplace where students buy supplies and discover magical wonders.</div>
+    <div class="section-item"><strong>Privet Drive</strong> - Harry's childhood home with the Dursleys, symbolizing his neglected upbringing.</div>
+    <div class="section-item"><strong>Forbidden Forest</strong> - Dangerous woodland near Hogwarts, home to centaurs, giant spiders, and mysteries.</div>
+    <div class="section-item"><strong>Ministry of Magic</strong> - Governing body of the wizarding world, often reflecting bureaucracy and corruption.</div>
+    <div class="section-item"><strong>Hogsmeade</strong> - The only all-wizard village in Britain, a place of leisure and adventure for students.</div>
+    <div class="section-item"><strong>Azkaban</strong> - Infamous wizard prison guarded by Dementors, symbolizing fear and despair.</div>
+    <div class="section-item"><strong>Gringotts Bank</strong> - Wizarding bank run by goblins, known for its deep vaults and treacherous defenses.</div>
+  </div>
+
+  <div id="summaries" class="tab-content">
+    <h2>Book Summaries</h2>
+    <div class="section-item"><strong>Philosopher's Stone</strong> - Harry discovers he is a wizard, attends Hogwarts, and prevents Voldemort from stealing the Sorcerer's Stone.</div>
+    <div class="section-item"><strong>Chamber of Secrets</strong> - Students are petrified, Harry uncovers Tom Riddle's diary, and defeats a basilisk to save Ginny.</div>
+    <div class="section-item"><strong>Prisoner of Azkaban</strong> - Harry learns Sirius Black is his godfather, uncovers betrayal by Pettigrew, and faces Dementors.</div>
+    <div class="section-item"><strong>Goblet of Fire</strong> - Harry competes in the Triwizard Tournament, witnesses Voldemort's return, and mourns Cedric Diggory's death.</div>
+    <div class="section-item"><strong>Order of the Phoenix</strong> - Harry forms Dumbledore's Army, resists Umbridge's tyranny, and loses Sirius in the Ministry battle.</div>
+    <div class="section-item"><strong>Half-Blood Prince</strong>- Harry and Dumbledore investigate Horcruxes, but Snape kills Dumbledore, leaving Harry to continue the fight.</div>
+    <div class="section-item"><strong>Deathly Hallows</strong> - Harry, Ron, and Hermione hunt Horcruxes, culminating in the Battle of Hogwarts and Voldemort's defeat.</div>
+  </div>
+  <h1></h1>
+  <a class="test" href="test.html"> Quiz .</a>
+
+  <script>
+    // Tab switching logic
+    const buttons = document.querySelectorAll('.tab-btn');
+    const contents = document.querySelectorAll('.tab-content');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        contents.forEach(c => c.classList.remove('active'));
+
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
